@@ -1,4 +1,4 @@
-v4.0.1 (UNRELEASED)
+v4.0.1 (2026-12-26)
 ===================
 
 - Fix ``UnboundLocalError`` in ``search()`` if the query cannot be
@@ -16,7 +16,7 @@ v4.0.1 (UNRELEASED)
 - Update build environment.
 
 
-4.0.0 (2026-05-25)
+v4.0.0 (2026-05-25)
 ===================
 
 - Require Mopidy >= 4.0.0.
