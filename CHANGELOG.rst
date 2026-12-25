@@ -1,3 +1,21 @@
+v4.0.1 (UNRELEASED)
+===================
+
+- Fix ``UnboundLocalError`` in ``search()`` if the query cannot be
+  translated.
+
+- Fix HTTP, timeout and connection errors propagating from
+  ``search()``.
+
+- Fix ``browse()`` errors for invalid URIs and failed requests.
+
+- Fix podcasts without ``trackName`` being skipped.
+
+- Add support for Python 3.15.
+
+- Update build environment.
+
+
 4.0.0 (2026-05-25)
 ===================
 
